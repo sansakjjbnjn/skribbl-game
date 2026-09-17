@@ -1,0 +1,19 @@
+{
+  "easy": [
+    "cat", "sun", "cup", "tree", "fish", "book", "star", "ball", "door", "boat",
+    "bird", "moon", "frog", "ring", "shoe", "cake", "kite", "duck", "bell", "drum",
+    "hand", "bear", "lion", "corn", "snow", "baby", "fire", "leaf", "ship", "milk",
+    "apple", "bread", "chair", "cloud", "clock", "grass", "heart", "house", "smile", "table"
+  ],
+  "medium": [
+    "castle", "guitar", "monkey", "rocket", "bridge", "camera", "dragon", "island", "pencil", "spider",
+    "candle", "banana", "bottle", "bucket", "circus", "doctor", "helmet", "magnet", "pirate", "rabbit",
+    "wizard", "anchor", "cookie", "feather", "hammer", "knight", "lizard", "orange", "pillow", "shield",
+    "tractor", "volcano", "window", "zombie", "cactus", "compass", "diamond", "dolphin", "glasses", "rainbow"
+  ],
+  "hard": [
+    "astronaut", "helicopter", "electricity", "quarantine", "microscope", "submarine", "parachute", "sandcastle", "lighthouse", "skyscraper",
+    "chandelier", "caterpillar", "blacksmith", "trampoline", "thermometer", "rollercoaster", "constellation", "scarecrow", "wheelbarrow", "camouflage",
+    "earthquake", "firefighter", "marshmallow", "motorcycle", "nightmare", "solar system", "treasure chest", "waterfall", "wind turbine", "archaeologist"
+  ]
+}

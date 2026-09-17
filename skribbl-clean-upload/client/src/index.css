@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f1f5f9;
+  /* Paper Grid Texture */
+  background-image: 
+    radial-gradient(#cbd5e1 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, rgba(241, 245, 249, 0.95), rgba(241, 245, 249, 0.95));
+  background-size: 20px 20px, 100% 100%;
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* Paper Card styling with tactile sketch border & shadow */
+.paper-card {
+  background-color: #ffffff;
+  border: 2px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.05), 0 0 0 1px rgba(226, 232, 240, 0.6);
+  border-radius: 1.25rem;
+}
+
+.paper-card-blue {
+  background-color: #ffffff;
+  border: 2px solid #bfdbfe;
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.08), 0 4px 6px -4px rgba(37, 99, 235, 0.05);
+  border-radius: 1.25rem;
+}
+
+/* Lined notebook paper texture for chat / roster */
+.paper-lined {
+  background-color: #ffffff;
+  background-image: linear-gradient(#f1f5f9 1px, transparent 1px);
+  background-size: 100% 28px;
+}
+
+/* Tactile 3D Button Effect */
+.btn-paper-blue {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-bottom: 4px solid #1d4ed8;
+  transition: all 0.1s ease;
+}
+.btn-paper-blue:hover {
+  background-color: #3b82f6;
+}
+.btn-paper-blue:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-paper-white {
+  background-color: #ffffff;
+  color: #1e293b;
+  border: 2px solid #cbd5e1;
+  border-bottom: 4px solid #94a3b8;
+  transition: all 0.1s ease;
+}
+.btn-paper-white:hover {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+}
+.btn-paper-white:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+/* Custom Scrollbar for Chat & Player List */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Prevent touch gestures on canvas from causing screen bounce */
+canvas {
+  touch-action: none;
+}
